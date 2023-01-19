@@ -1,1 +1,7 @@
-MVVM+C, CleanArchitecture 채택 이유
+해당 프로젝트에서 객체의 책임을 최소화하고 싶었습니다.  
+아래 이미지와 같이 전반적으로 객체를 분리하고 Protocol로 추상화 함에 따라, 각 역할들이 갖는 책임을 나눴습니다.  
+각자의 역할만 수행하게해 유지보수에 용이하며, 재사용성이 높도록 구현하였습니다.
+
+<br>
+
+<img width="1000" alt="이미지 제목" src="https://user-images.githubusercontent.com/92635121/213343528-f9d72f70-6c72-4dc5-87d2-4765cc6a3271.png">
